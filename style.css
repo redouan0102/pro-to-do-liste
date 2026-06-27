@@ -1,0 +1,87 @@
+/* Style global minimal */
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.todo-container {
+    background: white;
+    padding: 20px;
+    max-width: 400px;
+    width: 100%;
+    border: 1px solid #ccc;
+}
+
+/* Formulaire et listes */
+.input-section {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+#task-input {
+    flex: 1;
+    padding: 8px;
+}
+
+#error-message {
+    color: red;
+    font-size: 0.85rem;
+    margin: 5px 0;
+}
+
+.error-hidden {
+    display: none;
+}
+
+/* Compteurs */
+.counters-container {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    padding: 10px;
+    margin: 15px 0;
+    font-size: 0.9rem;
+}
+
+/* Liste des tâches */
+#tasks-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.task-content {
+    cursor: pointer;
+    flex: 1;
+}
+
+.task-date {
+    font-size: 0.75rem;
+    color: gray;
+    margin-left: 10px;
+}
+
+/* Style de validation (Tâche terminée) */
+.task-item.checked .task-text {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+    font-size: 1.2rem;
+}

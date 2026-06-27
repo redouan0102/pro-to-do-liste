@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liste de Tâches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="todo-container">
+        <h1>Gestionnaire de Tâches</h1>
+        
+        <div class="input-section">
+            <input type="text" id="task-input" placeholder="Ajouter une nouvelle tâche..." autocomplete="off">
+            <button id="add-btn">Ajouter</button>
+        </div>
+        <p id="error-message" class="error-hidden">Veuillez entrer une tâche valide !</p>
+
+        <div class="counters-container">
+            <div class="counter-box">Total: <span id="total-count">0</span></div>
+            <div class="counter-box completed">Terminées: <span id="completed-count">0</span></div>
+            <div class="counter-box remaining">Restantes: <span id="remaining-count">0</span></div>
+        </div>
+
+        <ul id="tasks-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
