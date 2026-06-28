@@ -1,4 +1,3 @@
-/* Style global minimal */
 body {
     font-family: sans-serif;
     background-color: #f4f4f4;
@@ -15,7 +14,6 @@ body {
     border: 1px solid #ccc;
 }
 
-/* Formulaire et listes */
 .input-section {
     display: flex;
     gap: 5px;
@@ -37,7 +35,6 @@ body {
     display: none;
 }
 
-/* Compteurs */
 .counters-container {
     display: flex;
     justify-content: space-between;
@@ -47,7 +44,6 @@ body {
     font-size: 0.9rem;
 }
 
-/* Liste des tâches */
 #tasks-list {
     list-style: none;
     padding: 0;
@@ -72,9 +68,8 @@ body {
     margin-left: 10px;
 }
 
-/* Style de validation (Tâche terminée) */
 .task-item.checked .task-text {
-    text-decoration: line-through;
+    text-decration: line-through;
     color: gray;
 }
 
